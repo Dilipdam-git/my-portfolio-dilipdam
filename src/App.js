@@ -77,8 +77,17 @@ function App() {
                   View My Projects
                 </a>
 
-                <a href="#contact" className="btn btn-outline-light">
+                <a href="#contact" className="btn btn-outline-light me-3">
                   Contact Me
+                </a>
+
+                <a
+                  href="/Dilip_Damodaran_Full_Stack_Resume.pdf"
+                  download="Dilip_Damodaran_Resume.pdf"
+                  className="btn btn-success mt-3 mt-md-0"
+                >
+                  <i className="bi bi-download me-2"></i>
+                  Download Resume
                 </a>
               </div>
             </div>
