@@ -73,23 +73,6 @@ function App() {
               </p>
 
               <div className="mt-4">
-                <a href="#projects" className="btn btn-primary me-3">
-                  View My Projects
-                </a>
-
-                <a href="#contact" className="btn btn-outline-light me-3">
-                  Contact Me
-                </a>
-
-                <a
-                  href="/Dilip_Damodaran_Full_Stack_Resume.pdf"
-                  download="Dilip_Damodaran_Resume.pdf"
-                  className="btn btn mt-3 mt-md-0"
-                >
-                  <i className="bi bi-download me-2"></i>
-                  Download Resume
-                </a>
-              </div><div className="mt-4">
   <a href="#projects" className="btn btn-primary me-3">
     View My Projects
   </a>
