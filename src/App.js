@@ -84,7 +84,7 @@ function App() {
                 <a
                   href="/Dilip_Damodaran_Full_Stack_Resume.pdf"
                   download="Dilip_Damodaran_Resume.pdf"
-                  className="btn btn-success mt-3 mt-md-0"
+                  className="btn btn mt-3 mt-md-0"
                 >
                   <i className="bi bi-download me-2"></i>
                   Download Resume
